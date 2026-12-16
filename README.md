@@ -114,22 +114,6 @@ beastyrecon history compare --help
 beastyrecon report export --help
 ```
 
-## Development roadmap
-
-| Version | Planned milestone |
-| --- | --- |
-| v0.1 | Core architecture, project scope, offline URL processing |
-| v0.2 | Historical archive providers, caching, provenance |
-| v0.3 | SQLite, persistent jobs, cross-platform CLI |
-| v0.4 | Authorized resource inventory and isolated browser worker |
-| v0.5 | Historical intelligence, parameters, evidence-backed asset maps |
-| v0.6 | Native desktop application |
-| v0.7 | Defensive observations and reporting |
-| v0.8 | Usability, accessibility, optional authorized monitoring |
-| v0.9 | Security hardening, benchmarks, packaging and compatibility tests |
-| v1.0 | Reviewed, tested and documented stable release |
-
-No milestone is marked complete until its acceptance criteria have been verified.
 
 ## Responsible use
 
