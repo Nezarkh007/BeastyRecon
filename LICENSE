@@ -1,0 +1,167 @@
+                    BEASTYRECON PROPRIETARY
+                    SOURCE-AVAILABLE LICENSE
+                     Version 1.0, December 2026
+
+Copyright (c) 2026 Nezar Khorri. All rights reserved.
+
+1. DEFINITIONS
+
+"Software" means the original BeastyRecon source code, binaries,
+documentation, graphics, and other materials made available by the
+Licensor under this License, excluding separately licensed components.
+
+"Licensor" means Nezar Khorri, to the extent that he owns or is authorized
+to license the applicable intellectual property rights.
+
+"You" means the individual or entity receiving or using the Software.
+
+"Permitted Use" means private, personal, non-commercial use, including
+self-directed learning and individual academic research or coursework,
+without compensation, financial benefit, or use on behalf of an employer,
+government, client, or other organization.
+
+"Commercial Use" means use for business, professional, governmental,
+organizational, or revenue-generating purposes, whether directly or
+indirectly, including paid security assessments, remunerated bug bounty
+activities, consulting, internal business operations, and commercial
+hosting or integration.
+
+2. LIMITED LICENSE GRANT
+
+Subject to compliance with this License, the Licensor grants You a
+limited, non-exclusive, non-transferable, royalty-free license to inspect,
+download, install, execute, compile, and privately modify the Software
+solely for Permitted Use.
+
+You may make local copies and backups as reasonably necessary for
+Permitted Use. Private modifications do not authorize distribution.
+
+No rights are granted except those expressly stated in this License or
+provided by applicable law or a separate written agreement.
+
+3. COMMERCIAL AND ORGANIZATIONAL USE
+
+Commercial Use is prohibited unless the Licensor has granted prior
+written permission under a separate license agreement.
+
+This restriction applies even where the Software is supplied without
+charge or where the user does not directly receive payment.
+
+4. REDISTRIBUTION AND RESALE
+
+Except as expressly permitted under Section 7 or by applicable law,
+You may not, without the Licensor's prior written permission:
+
+(a) Publish, redistribute, mirror, or otherwise supply the Software
+    or substantial portions of it to any third party, whether free
+    of charge or for payment.
+
+(b) Distribute modified versions, derivative works incorporating
+    protected portions of the Software, compiled binaries, or
+    rebranded editions.
+
+(c) Sell, rent, sublicense, lease, or offer the Software as a hosted
+    service or as part of a commercial product or service.
+
+(d) Remove or alter copyright notices, authorship notices, or this
+    License in copies of the Software.
+
+You may share links to the official repository without reproducing
+or redistributing the Software itself.
+
+5. OWNERSHIP AND BRANDING
+
+All rights in the original Software not expressly granted remain
+reserved by the Licensor or the applicable rightsholder.
+
+This License does not transfer ownership of the Software or grant
+permission to use the BeastyRecon name, logo, or branding to imply
+endorsement, affiliation, or authorization.
+
+Nothing in this License transfers ownership of Your independent work
+to the Licensor or restricts independently developed software that
+does not incorporate protected material from BeastyRecon.
+
+6. RESPONSIBLE USE
+
+You must use the Software in accordance with applicable law, data
+provider terms, privacy obligations, and relevant authorization
+requirements.
+
+Live security assessments must be conducted only on systems for
+which You have appropriate authorization.
+
+The Licensor grants no permission to access any third-party system
+or data.
+
+7. THIRD-PARTY RIGHTS AND HOSTING PLATFORMS
+
+Third-party components remain subject to their respective licenses
+and notices. This License does not supersede or restrict rights
+granted directly by those licenses.
+
+Where the Software is publicly hosted on GitHub, this License does
+not limit the viewing and in-platform forking rights granted by
+GitHub's applicable Terms of Service. Such platform permissions do
+not constitute a general license for independent redistribution,
+resale, or Commercial Use.
+
+Nothing in this License restricts rights that cannot lawfully be
+waived or excluded.
+
+8. TERMINATION
+
+Your rights under this License terminate automatically if You fail
+to comply with its conditions, to the extent permitted by law.
+
+Upon termination, You must cease use and delete copies in Your
+possession or control, except where retention is required by law
+or independently permitted under third-party licenses.
+
+Reinstatement requires written permission from the Licensor.
+
+Provisions intended to survive termination, including ownership,
+disclaimers, and limitations of liability, remain applicable.
+
+9. DISCLAIMER OF WARRANTY
+
+TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, THE SOFTWARE IS
+PROVIDED "AS IS" AND "AS AVAILABLE", WITHOUT WARRANTIES OF ANY
+KIND, EXPRESS OR IMPLIED, INCLUDING MERCHANTABILITY, FITNESS FOR
+A PARTICULAR PURPOSE, ACCURACY, SECURITY, AND NON-INFRINGEMENT.
+
+THE LICENSOR DOES NOT WARRANT THAT THE SOFTWARE WILL BE
+UNINTERRUPTED, ERROR-FREE, SECURE, OR SUITABLE FOR ANY PARTICULAR
+SECURITY ASSESSMENT.
+
+10. LIMITATION OF LIABILITY
+
+TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, THE LICENSOR
+SHALL NOT BE LIABLE FOR DIRECT, INDIRECT, INCIDENTAL, SPECIAL,
+CONSEQUENTIAL, OR EXEMPLARY DAMAGES ARISING FROM OR RELATING TO
+THE SOFTWARE OR ITS USE OR INABILITY TO BE USED, INCLUDING DATA
+LOSS, BUSINESS INTERRUPTION, OR LOST PROFITS, EVEN IF ADVISED
+OF THE POSSIBILITY OF SUCH DAMAGES.
+
+NOTHING IN THIS LICENSE EXCLUDES LIABILITY WHERE EXCLUSION IS
+PROHIBITED BY APPLICABLE LAW.
+
+11. SEVERABILITY
+
+If any provision of this License is held invalid or unenforceable,
+the remaining provisions shall continue to apply to the extent
+permitted by applicable law.
+
+12. COMMERCIAL LICENSING AND CONTACT
+
+Requests for commercial use, redistribution, organizational
+deployment, or other permissions must be directed to:
+
+    Nezar Khorri
+    Email: nezar.khourri@gmail.com
+    GitHub: https://github.com/Nezarkh007
+
+The Licensor reserves the right to grant or decline additional
+permissions.
+
+                  END OF TERMS AND CONDITIONS
