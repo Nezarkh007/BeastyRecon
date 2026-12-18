@@ -37,7 +37,7 @@ All processing takes place locally, without requiring cloud services, external A
 ## Desktop Interface
 
 <p align="center">
-  <img src="docs/owner-images/Overview.png" width="100%" alt="BeastyRecon Dashboard">
+  <img src="Overview.png" width="100%" alt="BeastyRecon Dashboard">
 </p>
 
 The Midnight Blue interface provides a centralized workspace for managing projects, inspecting assets, comparing historical datasets and generating reports.
@@ -94,31 +94,31 @@ The Midnight Blue interface provides a centralized workspace for managing projec
 
 Manage isolated research projects and define their authorized hostname scope.
 
-![Projects](docs/owner-images/Projects.png)
+![Projects](Projects.png)
 
 ### Inventory
 
 Search, filter and inspect normalized URL records alongside their original source information.
 
-![Inventory](docs/owner-images/Inventory.png)
+![Inventory](Inventory.png)
 
 ### Historical Intelligence
 
 Compare successive dataset snapshots to understand changes in observed assets.
 
-![History](docs/owner-images/History.png)
+![History](History.png)
 
 ### Imports & Jobs
 
 Monitor dataset processing, inspect import results and manage interrupted operations.
 
-![Imports](docs/owner-images/Imports.png)
+![Imports](Imports.png)
 
 ### Reports
 
 Generate structured reports for offline analysis and documentation.
 
-![Reports](docs/owner-images/Reports.png)
+![Reports](Reports.png)
 
 ## How It Works
 
