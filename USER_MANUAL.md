@@ -8,7 +8,7 @@ This guide describes the internal application. The public showcase does not incl
 
 This preview documents an internal build. No public installer is approved yet. Follow the installation instructions supplied with a verified distribution when available. The CLI examples assume PowerShell 7, an absolute path to the executable stored in $cli, and a fresh private writable working directory. Use the same directory for the GUI and CLI. Run doctor before importing. Back up before migrating an older database.
 
-![First launch](docs/owner-images/Welcome.png)
+![First launch](Welcome.png)
 
 **Create a project** opens the scope form. Use a unique lowercase slug such as spring-review, up to 63 letters, numbers and internal hyphens. Enter example.org without scheme, port or path. Create project saves it. Only use authorized data. Subdomains including www require separate projects. There is no scope editor, rename or delete button.
 
@@ -34,7 +34,7 @@ The selector switches projects. The wolf and bottom menu toggle the sidebar. Com
 
 ## Seven workspaces
 
-![Overview](docs/owner-images/Overview.png)
+![Overview](Overview.png)
 
 1. **Overview.** Click indexed URLs, configured host count or snapshots for Inventory, Projects or History. One host means one configured scope even when the inventory is empty. The trend covers up to twelve snapshots by ID. Click changes or chart for History. Recent imports shows three jobs with UTC start, processed rows and status. Select a row or View all imports for Jobs.
 2. **Projects.** Select a slug and Open selected or double-click. Create project opens setup. Open workspace starts another window.
@@ -44,8 +44,8 @@ The selector switches projects. The wolf and bottom menu toggle the sidebar. Com
 6. **Reports.** Export report saves summaries as offline HTML, JSON, JSONL or CSV. JSONL starts with metadata and continues with metrics. CSV repeats report context. Metrics include first-source coverage, snapshot quality and latest paths, parameter names and query classification. Use Inventory for individual rows. Inspect paths and query strings before sharing.
 7. **Settings.** Text 14–20 px, file ceiling 1–1024 MiB, compact rows, workspace path, Open another workspace and CLI help. Preferences, project, sidebar and column visibility use midnight.ini. Filters and pagination reset on navigation.
 
-![Inventory](docs/owner-images/Inventory.png)
-![Comparison](docs/owner-images/History.png)
+![Inventory](Inventory.png)
+![Comparison](History.png)
 
 Source and logical row identify the first accepted occurrence. CSV excludes its header. First and last observations are import times from stored snapshots. Legacy dates may be unavailable. Scope is a local inclusion rule, never evidence of permission.
 
