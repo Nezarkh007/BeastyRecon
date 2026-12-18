@@ -1,165 +1,348 @@
-<div align="center">
 
-# BeastyRecon
+<p align="center">
+  <img src="MidnightWolf.png" width="150" alt="BeastyRecon Logo">
+</p>
 
-**Hunt Smarter. See Deeper.**
+<h1 align="center">BeastyRecon</h1>
 
-A local-first cybersecurity reconnaissance and historical web intelligence platform.
+<p align="center">
+  <strong>Hunt Smarter. See Deeper.</strong>
+</p>
 
-[![Status](https://img.shields.io/badge/Status-Planned_V1.0-C5A059)](#development-roadmap)
-[![Architecture](https://img.shields.io/badge/Architecture-CLI_First-181B20)](#architecture)
-[![License](https://img.shields.io/badge/License-Proprietary-C5A059)](./LICENSE)
-[![Source](https://img.shields.io/badge/Source-Available-blue)](./LICENSE)
-[![Commercial Use](https://img.shields.io/badge/Commercial_Use-Restricted-red)](./LICENSE)
-[![Redistribution](https://img.shields.io/badge/Redistribution-Restricted-red)](./LICENSE)
-[![Author](https://img.shields.io/badge/Author-Nezar_Khorri-black)](https://github.com/Nezarkh007)
+<p align="center">
+  Offline Asset Intelligence & Historical Analysis
+</p>
 
-</div>
+<p align="center">
+  <img src="https://img.shields.io/badge/Version-0.6.0--dev-2563EB?style=for-the-badge">
+  <img src="https://img.shields.io/badge/Status-Development_Preview-D4AF37?style=for-the-badge">
+  <img src="https://img.shields.io/badge/License-Proprietary-991B1B?style=for-the-badge">
+  <img src="https://img.shields.io/badge/Architecture-Offline-15803D?style=for-the-badge">
+</p>
 
 ---
 
 ## Overview
 
-BeastyRecon is designed to unify passive reconnaissance, historical URL intelligence, resource organization, and defensive security analysis in a single, extensible workspace.
+**BeastyRecon** is an offline asset inventory and historical intelligence platform designed for authorized cybersecurity researchers.
 
-The project focuses on deterministic analysis, local data ownership, reproducible results, and a low-resource, cross-platform architecture. It is designed for cybersecurity professionals, students, OSINT researchers, and security researchers operating within authorized scopes.
+It transforms raw URL datasets into structured, searchable and traceable intelligence, enabling researchers to understand how their collected assets evolve over time.
 
-> **Development status:** V1.0 is planned and in preparation. The capabilities, architecture, platform targets, and commands below describe the intended product, not a verified working release.
+Unlike conventional reconnaissance tools, BeastyRecon focuses on the organization, correlation and historical analysis of previously collected data rather than active scanning.
 
-## Planned features
+All processing takes place locally, without requiring cloud services, external APIs or user accounts.
 
-| Capability | Description |
-| --- | --- |
-| Historical archives | Collect historical URL observations from Internet Archive and Common Crawl. |
-| URL intelligence | Parse, normalize, deduplicate, filter, and organize URL datasets. |
-| Parameter analysis | Extract parameter names, track historical observations, and redact sensitive values. |
-| Resource inventory | Organize recorded resources and perform bounded, read-only inventory within explicitly authorized scopes. |
-| Historical comparisons | Compare observation periods, timestamps, and resource changes. |
-| Asset mapping | Visualize evidence-supported relationships between assets and resources. |
-| Defensive observations | Document authorized security-header, TLS, and cookie configuration observations. |
-| Project management | Maintain separate research projects and local datasets. |
-| Persistent jobs | Track progress, preserve checkpoints, and resume interrupted work. |
-| Reporting | Export evidence-backed results in TXT, JSON, CSV, HTML, and PDF formats. |
+> **Development Preview:** BeastyRecon is currently under active development. This repository showcases its capabilities, interface and documentation. Public executable downloads have not yet been approved.
 
-## Application editions
+## Desktop Interface
 
-**BeastyRecon CLI** is intended to provide a lightweight, standalone terminal experience with machine-readable output, shell completion, offline processing, and no mandatory graphical environment or AI components.
+<p align="center">
+  <img src="docs/owner-images/Overview.png" width="100%" alt="BeastyRecon Dashboard">
+</p>
 
-**BeastyRecon Desktop** is intended to provide a native black-and-gold graphical workspace with searchable results, historical timelines, project management, interactive asset maps, and local reporting.
+The Midnight Blue interface provides a centralized workspace for managing projects, inspecting assets, comparing historical datasets and generating reports.
 
-Both editions share the same core services and security policies.
+## Key Features
 
-## Platform targets
+### Asset Inventory
 
-| Platform | Priority |
-| --- | --- |
-| Kali Linux | Primary |
-| Parrot OS | Primary |
-| Ubuntu / Debian | Primary |
-| Windows 10 / 11 | Primary |
-| Arch Linux / Fedora | Secondary |
-| macOS / ARM64 Linux | Future |
+- Structured URL inventory management.
+- URL normalization and deduplication.
+- Searchable and filterable asset records.
+- Project-based hostname scope enforcement.
+- Manual URL validation and entry.
+- Source and record provenance tracking.
 
-Platform support is a development target and will be confirmed through actual builds and tests. Native Linux binaries, Debian packages, AppImage desktop builds, and Windows executables and installers are planned.
+### Historical Intelligence
 
-## Architecture
+- Dataset snapshot creation.
+- Historical snapshot comparisons.
+- Identification of newly observed URLs.
+- Identification of missing URLs.
+- Detection of occurrence-frequency changes.
+- Historical query parameter analysis through the CLI.
+
+### Dataset Processing
+
+- TXT, CSV, JSON and JSONL support.
+- Transactional dataset imports.
+- Invalid and out-of-scope record detection.
+- Import progress tracking.
+- Cooperative import cancellation.
+- Interrupted-import recovery.
+
+### Reporting
+
+- HTML reports.
+- CSV exports.
+- JSON and JSONL exports.
+- Filtered inventory exports.
+- Dataset quality metrics.
+- Source coverage analysis.
+
+### Offline-First Architecture
+
+- Local SQLite storage.
+- No cloud dependency.
+- No mandatory registration.
+- No external API requirements.
+- Independent desktop and CLI interfaces.
+
+## Interface Gallery
+
+### Projects
+
+Manage isolated research projects and define their authorized hostname scope.
+
+![Projects](docs/owner-images/Projects.png)
+
+### Inventory
+
+Search, filter and inspect normalized URL records alongside their original source information.
+
+![Inventory](docs/owner-images/Inventory.png)
+
+### Historical Intelligence
+
+Compare successive dataset snapshots to understand changes in observed assets.
+
+![History](docs/owner-images/History.png)
+
+### Imports & Jobs
+
+Monitor dataset processing, inspect import results and manage interrupted operations.
+
+![Imports](docs/owner-images/Imports.png)
+
+### Reports
+
+Generate structured reports for offline analysis and documentation.
+
+![Reports](docs/owner-images/Reports.png)
+
+## How It Works
 
 ```mermaid
 flowchart TD
-    A[BeastyRecon CLI] --> C[Shared Go application services]
-    B[BeastyRecon Desktop] --> C
-    C --> D[Project and scope policy]
-    D --> E[Job orchestrator]
-    E --> F[Independent processing engines]
-    F --> G[SQLite and local evidence store]
+    A[Collected URL Datasets] --> B[Input Validation]
+    B --> C[URL Normalization]
+    C --> D[Scope Enforcement]
+    D --> E[Deduplication]
+    E --> F[Local Asset Inventory]
+    F --> G[Historical Snapshots]
+    G --> H[Comparative Analysis]
+    H --> I[Reports and Exports]
 ```
 
-### Planned technology stack
+1. Create a project for an authorized hostname.
+2. Import previously collected URL datasets.
+3. Review accepted, duplicate, invalid and out-of-scope records.
+4. Compare successive snapshots.
+5. Inspect asset provenance and historical changes.
+6. Export structured intelligence for further analysis.
 
-- **Core:** Go and Cobra
-- **Desktop:** Tauri, React, TypeScript, and Tailwind CSS
-- **Storage:** SQLite
-- **Visualizations:** Recharts and Cytoscape.js
-- **Optional browser worker:** Playwright
-- **Testing:** Go test, Vitest, and Playwright
-- **CI:** GitHub Actions
+BeastyRecon does not contact imported URLs or verify their live availability.
 
-The V1 design excludes artificial intelligence, mandatory cloud hosting, paid APIs, and mandatory online accounts. Public providers remain subject to their terms and usage limits.
+## Technical Architecture
 
-## Operating modes
+```mermaid
+flowchart LR
+    U[Researcher] --> GUI[Python / Qt Desktop]
+    U --> CLI[Go CLI]
+    GUI --> CLI
+    GUI -->|Read-only SQL| DB[(SQLite)]
+    CLI --> DB
+    CLI --> R[Reports and Exports]
+```
 
-- **Passive (default):** Collect from approved historical archive providers without contacting assessed hosts.
-- **Offline:** Process local files and saved datasets without network access.
-- **Authorized:** Perform bounded, read-only inventory and defensive observations within explicit authorization and scope.
-- **Laboratory:** Use isolated local fixtures for controlled testing.
+| Component | Technology |
+|---|---|
+| Core Engine | Go |
+| Desktop Application | Python |
+| GUI Framework | PySide6 / Qt |
+| Database | SQLite |
+| Desktop Packaging | PyInstaller |
+| Report Formats | HTML, CSV, JSON, JSONL |
+| Communication | Local process execution |
 
-Historical archive observations do not prove that a resource exists today, and missing archive records do not prove it was deleted.
+## Performance
 
-## Getting started
+The following measurements were recorded during internal development testing of version 0.6.0-dev.
 
-V1.0 is not yet available as a verified release. Installation instructions, build prerequisites, release downloads, and tested execution examples will be added when the corresponding builds are ready.
+| Benchmark | Result |
+|---|---:|
+| Import of 100,000 distinct URLs | 3.67 seconds |
+| Import throughput | Approximately 27,250 URLs/s |
+| Peak import working set | 20.79 MiB |
+| Previous report peak memory | 57.30 MiB |
+| Optimized report peak memory | 33.96 MiB |
+| Report memory reduction | 40.7% |
+| Go statement coverage | 80.3% |
 
-### Proposed CLI examples
+**Test environment**
 
-The following illustrate the intended interface; they are not currently guaranteed to run:
+- Intel Core i7-10850H
+- 16 GB RAM
+- Windows 11
+
+These are internal measurements, not independent benchmarks or guaranteed performance figures. The optimized report export used less memory but took longer in the measured comparison.
+
+## Platform Compatibility
+
+| Platform | Verification Status |
+|---|---|
+| Windows 11 x64 | Internal execution tests passed |
+| Debian 13 x86-64 under WSL2 | Internal execution tests passed |
+| Windows 10 | Not verified |
+| Ubuntu | Not verified |
+| Kali Linux | Not verified |
+| Parrot OS | Not verified |
+| ARM64 | Not verified |
+
+Final clean-installation and distribution verification remain pending.
+
+## Command-Line Interface
+
+BeastyRecon includes an independent CLI for local dataset processing and historical analysis.
+
+Example commands for a verified internal installation:
 
 ```bash
-beastyrecon --help
-beastyrecon version
-beastyrecon doctor
-beastyrecon project create --help
-beastyrecon import --help
-beastyrecon analyze urls --help
-beastyrecon history compare --help
-beastyrecon report export --help
+beastyrecon project create lab example.org
+
+beastyrecon import lab testdata/lesson1.txt
+
+beastyrecon import lab testdata/lesson2.txt
+
+beastyrecon snapshot list lab
+
+beastyrecon report export lab html > summary.html
 ```
 
+These examples use synthetic datasets supplied in this repository. They do not require contacting external targets.
 
-## Responsible use
+## Demonstration Datasets
 
-BeastyRecon is designed for lawful research, education, and authorized security work. Permission to use the software does not grant permission to access any third-party system.
+Four synthetic datasets are provided for educational demonstrations:
 
-Respect asset scope, provider terms, and applicable privacy requirements. Defensive observations are not automatically confirmed vulnerabilities.
+- [Dataset 01](testdata/lesson1.txt)
+- [Dataset 02](testdata/lesson2.txt)
+- [Dataset 03](testdata/lesson3.txt)
+- [Dataset 04](testdata/lesson4.txt)
+
+All demonstration URLs use `example.org`.
+
+Comparing the third and fourth datasets produces:
+
+| Category | Records |
+|---|---:|
+| Added | 12 |
+| Missing | 1 |
+| Unchanged | 16 |
+
+A missing record indicates absence from a collected dataset, not necessarily removal from a live website.
+
+## Security & Privacy
+
+BeastyRecon follows an offline-first approach.
+
+- Processing is performed locally.
+- Imported URLs are not contacted.
+- Project scope is enforced during data processing.
+- Database writes use transactional mechanisms.
+- Interrupted imports can be reconciled.
+
+Local databases, source paths, query strings and exported reports are currently stored in plaintext.
+
+Users should remove credentials, access tokens and private identifiers before importing datasets and protect their local workspaces appropriately.
+
+## Development Roadmap
+
+### Version 0.6.0 — Development Preview
+
+- [x] Core URL inventory engine
+- [x] Desktop interface
+- [x] Independent CLI
+- [x] Historical snapshot comparisons
+- [x] Dataset provenance
+- [x] Import cancellation and recovery
+- [x] Structured report generation
+- [x] Internal Windows and Linux execution tests
+
+### Version 1.0 — Planned
+
+- [ ] Complete accessibility verification
+- [ ] Clean-installation testing
+- [ ] Expanded platform verification
+- [ ] Third-party redistribution compliance
+- [ ] Final distribution packaging
+- [ ] Approved downloadable releases
+
+### Future Research & Development
+
+Potential future capabilities include:
+
+- Advanced scope management.
+- Multiple hostnames per project.
+- Sensitive URL detection.
+- Encrypted workspace options.
+- Advanced historical parameter intelligence.
+- Dataset similarity analysis.
+- Improved backup and restoration.
+
+Future features are proposals and are not guaranteed release commitments.
+
+## Documentation
+
+| Document | Description |
+|---|---|
+| [User Manual](USER_MANUAL.md) | Desktop and CLI usage |
+| [Installation](INSTALLATION.md) | Installation and platform status |
+| [Changelog](CHANGELOG.md) | Development history |
+| [Release Notes](RELEASE_NOTES.md) | Version information |
+| [Third-Party Notices](THIRD_PARTY_NOTICES.md) | Dependency acknowledgments |
+| [License](LICENSE) | Proprietary licensing terms |
+
+## Responsible Use
+
+BeastyRecon is intended for authorized cybersecurity research, education and offline dataset analysis, subject to its license.
+
+Users are responsible for obtaining appropriate authorization and handling imported information lawfully.
+
+BeastyRecon does not perform active reconnaissance, vulnerability scanning, exploitation or live target availability checks.
 
 ## License
 
-BeastyRecon is intended to be distributed under the [BeastyRecon Proprietary Source-Available License, Version 1.0](./LICENSE).
+Copyright © 2026 Nezar Khorri.
 
-| Activity | Permission |
-| --- | --- |
-| Personal non-commercial use | Permitted |
-| Individual non-commercial academic use | Permitted |
-| Private modifications for permitted use | Permitted |
-| Commercial or organizational use | Requires written permission |
-| Paid bug bounty activities and consulting | Requires written permission |
-| Resale | Prohibited without written permission |
-| Independent redistribution, including free redistribution | Prohibited without written permission |
+BeastyRecon is proprietary software governed by the terms of the original [LICENSE](LICENSE).
 
-GitHub's applicable in-platform viewing and forking permissions and separately licensed third-party components remain unaffected.
+The application implementation is maintained privately.
 
-BeastyRecon is **source-available, not open-source software**. See the full license for complete terms.
+Professional, organizational and commercial use requires separate written permission as specified in the license.
 
-## Author and licensing
+Third-party components remain subject to their respective licensing terms.
+
+## Developer
 
 **Nezar Khorri**
 
-- GitHub: [Nezarkh007](https://github.com/Nezarkh007)
-- Email: [nezar.khourri@gmail.com](mailto:nezar.khourri@gmail.com)
+Independent Developer | Cybersecurity Researcher
 
-For commercial licensing, organizational deployment, resale, or redistribution permissions, contact the author.
-
-## Research references
-
-The project draws inspiration from the documented workflows of [waybackurls](https://github.com/tomnomnom/waybackurls), [Galer](https://github.com/dwisiswant0/galer), [NucleiFuzzer](https://github.com/0xKayala/NucleiFuzzer), and [Param.waybackurls](https://github.com/Nezarkh007/Param.waybackurls). BeastyRecon is intended as an independent implementation, not a fork or clone of these projects.
+- GitHub: [@Nezarkh007](https://github.com/Nezarkh007)
+- Licensing inquiries: Contact the developer.
 
 ---
 
-<div align="center">
+<p align="center">
+  <img src="MidnightWolf.png" width="65" alt="BeastyRecon">
+</p>
 
-**BEASTYRECON**
+<p align="center">
+  <strong>BEASTYRECON</strong><br>
+  Hunt Smarter. See Deeper.
+</p>
 
-*Hunt Smarter. See Deeper.*
-
-Copyright © 2026 Nezar Khorri. All rights reserved.
-
-</div>
+<p align="center">
+  Designed and developed by Nezar Khorri.
+</p>
