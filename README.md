@@ -218,6 +218,9 @@ All URL processing is local; imported URLs are not contacted. Databases, source 
 - [User manual](USER_MANUAL.md)
 - [Installation](INSTALLATION.md)
 - [Changelog](CHANGELOG.md)
+- [0.6.0-dev preview notes](RELEASE_NOTES.md)
+- [Sample datasets](testdata/)
+- [Third-party notices](THIRD_PARTY_NOTICES.md)
 - [License](LICENSE)
 
 ## License

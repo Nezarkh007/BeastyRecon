@@ -1,0 +1,11 @@
+https://example.org/library/1?page=1
+https://example.org/library/2?page=1
+https://example.org/library/3?page=1
+https://example.org/library/4?page=1
+https://example.org/library/5?page=1
+https://example.org/library/6?page=1
+https://example.org/library/7?page=1
+https://example.org/library/8?page=1
+https://example.org/library/9?page=1
+https://example.org/library/10?page=1
+https://example.org/library/11?page=1
