@@ -18,7 +18,7 @@ Private review build.
 - Earlier milestones introduced sealed imports, mapped formats, job attempts and summary reports. Cumulative addresses remain available across upgrades.
 - The application checks encoding and size before import. Back up before migrating legacy data.
 
-No V1.0 release or executable distribution has been approved. See [Release Notes](RELEASE_NOTES.md) and [Installation](INSTALLATION.md) for current status.
+The [Windows x64 preview](https://github.com/Nezarkh007/BeastyRecon/releases/tag/v0.6.0-dev) is available for private testing. Public redistribution is pending review. See [Release Notes](RELEASE_NOTES.md) and [Installation](INSTALLATION.md) for current status.
 
 ### Internal benchmark notes (0.6.0-dev)
 

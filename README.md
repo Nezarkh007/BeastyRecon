@@ -28,7 +28,7 @@
 
 BeastyRecon is an offline URL inventory and historical analysis application for authorized bug bounty hunters and cybersecurity researchers. It turns raw URL files into a clean, searchable research database and shows what changed between reconnaissance sessions.
 
-> Development Preview — v0.6.0-dev. Public executable availability is pending. The implementation is proprietary and maintained privately.
+> **v0.6.0-dev** · The [Windows x64 preview](https://github.com/Nezarkh007/BeastyRecon/releases/tag/v0.6.0-dev) is available for private testing. Public redistribution is pending review. [Installation guide](INSTALLATION.md)
 
 ![BeastyRecon dashboard](Overview.png)
 
@@ -135,7 +135,7 @@ BeastyRecon does not crawl websites, collect URLs from the internet, check live 
 
 ![Welcome](Welcome.png)
 
-When a verified distribution is available, follow the [installation guide](INSTALLATION.md), launch the application and create a project or explore the local synthetic demo. See the [user manual](USER_MANUAL.md) for the full desktop and CLI workflow.
+Download the ZIP from the [Windows x64 preview](https://github.com/Nezarkh007/BeastyRecon/releases/tag/v0.6.0-dev), verify its checksum and extract the entire archive. Open `BeastyRecon\BeastyRecon.exe` and try the synthetic demo. Keep the `_internal` folder beside the executable. See the [installation guide](INSTALLATION.md) to keep project data separate from the app and the [manual](USER_MANUAL.md) for a walkthrough.
 
 ## Technical Architecture
 
@@ -197,17 +197,24 @@ Final clean-installation and distribution verification remain pending.
 
 ## CLI quick example
 
-With a verified installation and a fresh workspace, create two local TXT files named baseline.txt and update.txt containing synthetic example.org URLs (one per line).
+Open PowerShell 7 in the extracted folder that contains `LICENSE` and the `BeastyRecon` directory. This example creates a fresh private workspace for two synthetic datasets.
 
-```bash
-beastyrecon project create lab example.org
-beastyrecon import lab baseline.txt
-beastyrecon import lab update.txt
-beastyrecon snapshot list lab
-beastyrecon report export lab html > summary.html
+```powershell
+$cli = (Resolve-Path '.\BeastyRecon\_internal\bin\beastyrecon-dev.exe').Path
+$app = (Resolve-Path '.\BeastyRecon\BeastyRecon.exe').Path
+$lab = New-Item -ItemType Directory -Path (Join-Path $HOME ("BeastyLab-" + [guid]::NewGuid()))
+Set-Location $lab.FullName
+& $cli doctor
+'https://example.org/old','https://example.org/shared' | Set-Content baseline.txt
+'https://example.org/new','https://example.org/shared' | Set-Content update.txt
+& $cli project create lab example.org
+& $cli import lab baseline.txt
+& $cli import lab update.txt
+& $cli snapshot diff lab 1 2
+& $cli report export lab html > summary.html
 ```
 
-See the user manual for snapshot comparisons and additional commands.
+The comparison should show `/old` as absent and `/new` as added. Open `summary.html` to read the report. Run `& $app` from this same session to explore project `lab` in the desktop app.
 
 ## Privacy and responsible use
 

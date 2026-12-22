@@ -2,11 +2,11 @@
 
 **v0.6.0 Development Preview · engineering version 0.6.0-dev**
 
-This guide describes the internal application. The public showcase does not include an approved executable. See [Installation](INSTALLATION.md) and [License](LICENSE).
+The [Windows x64 preview](https://github.com/Nezarkh007/BeastyRecon/releases/tag/v0.6.0-dev) is available for private testing. Public redistribution is pending review. See [Installation](INSTALLATION.md) and [License](LICENSE).
 
 ## First launch
 
-This preview documents an internal build. No public installer is approved yet. Follow the installation instructions supplied with a verified distribution when available. The CLI examples assume PowerShell 7, an absolute path to the executable stored in $cli, and a fresh private writable working directory. Use the same directory for the GUI and CLI. Run doctor before importing. Back up before migrating an older database.
+Follow the separate workspace steps in [Installation](INSTALLATION.md) to set `$cli` and `$app`. The CLI examples assume PowerShell 7, an absolute path to the executable stored in $cli, and a fresh private writable working directory. Use the same directory for the GUI and CLI. Run doctor before importing. Back up before migrating an older database.
 
 ![First launch](Welcome.png)
 

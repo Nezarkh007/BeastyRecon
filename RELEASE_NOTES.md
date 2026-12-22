@@ -1,6 +1,6 @@
 # Preview notes
 
-This page describes the engineering preview. V1.0.0 has not been released. No downloads are approved.
+This page describes the engineering preview. V1.0.0 has not been released. The [Windows x64 preview](https://github.com/Nezarkh007/BeastyRecon/releases/tag/v0.6.0-dev) is available for private testing. Public redistribution is pending review.
 
 The current application compares offline URL inventory exports by exact hostname. Manual URL additions no longer become historical datasets. Invalid change filters produce an error. Imports record transaction receipts for recovery and reports stream complete exports.
 

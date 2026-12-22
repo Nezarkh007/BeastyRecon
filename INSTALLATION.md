@@ -1,23 +1,37 @@
-# BeastyRecon — Installation and platform status
+# Install the Windows x64 preview
 
-**v0.6.0 Development Preview (engineering version 0.6.0-dev)**
+The [Windows x64 preview](https://github.com/Nezarkh007/BeastyRecon/releases/tag/v0.6.0-dev) is available for private testing. Public redistribution is pending review. There is no Linux download for this version.
 
-This documentation-only preview does not include an approved public executable or installer. No V1.0 release is approved. GitHub-generated source archives of the showcase contain documentation and examples, not the application implementation. Do not use older development archives. Check the release notes and SHA-256 manifest before installing any future package.
+1. Sign in with repository access and open the [Windows x64 preview](https://github.com/Nezarkh007/BeastyRecon/releases/tag/v0.6.0-dev).
+2. Download `BeastyRecon-0.6.0-dev-Windows-x64.zip` and its `.sha256` file into the same folder. The automatic GitHub source archives contain the showcase files only.
+3. Open PowerShell in the download folder and run the check below. Stop if it fails.
 
-| Platform | Engineering evidence | Public package |
-|---|---|---|
-| Windows 11 x64 | Desktop and CLI exercised locally | Withheld |
-| Debian 13 x86-64 | CLI and Qt desktop exercised under WSL2 with WSLg | Withheld |
-| Ubuntu, Kali, Parrot, Windows 10, ARM64 | Separate compatibility checks required | None |
+```powershell
+$zip = 'BeastyRecon-0.6.0-dev-Windows-x64.zip'
+$expected = ((Get-Content "$zip.sha256" -Raw) -split '\s+')[0]
+if ((Get-FileHash $zip -Algorithm SHA256).Hash -ne $expected) { throw 'Checksum mismatch' }
+```
 
-For a future authorized release use the entire folder for your OS and architecture. Verify the package checksum against the separately published manifest using Get-FileHash on Windows or sha256sum on Linux. A checksum detects changes and does not by itself authenticate a publisher. Keep project databases in a private writable workspace outside the application directory. Back up the entire workspace before upgrades.
+The published ZIP has SHA-256 `891a3256d4a60188ac94de2360305096847ac96f3cd0c5ea06a1c1b60c559d2d`.
 
-The [manual](USER_MANUAL.md) describes the preview. The Windows PowerShell examples assume the executable path has been supplied. Linux users can use the same CLI arguments with a local executable and UTF-8 files.
+## Launch
 
-## Before executable distribution
+Choose **Extract All** in File Explorer. Keep the entire folder together. For a quick trial, open `BeastyRecon\BeastyRecon.exe` from a writable location. The app uses its working directory for data, so changing folders can make an existing project appear missing.
 
-Third-party redistribution compliance, final clean-installation checks, accessibility verification and final package validation remain pending. WSL2 testing does not establish native Linux or cross-distribution compatibility.
+For a separate workspace, open PowerShell 7 in the extracted folder containing `LICENSE` and run this once.
 
-## Explore the preview
+```powershell
+$cli = (Resolve-Path '.\BeastyRecon\_internal\bin\beastyrecon-dev.exe').Path
+$app = (Resolve-Path '.\BeastyRecon\BeastyRecon.exe').Path
+$lab = New-Item -ItemType Directory -Path (Join-Path $HOME ("BeastyLab-" + [guid]::NewGuid()))
+Set-Location $lab.FullName
+& $cli doctor
+$lab.FullName
+& $app
+```
 
-Read the [user manual](USER_MANUAL.md), [release notes](RELEASE_NOTES.md) and [license](LICENSE). Synthetic datasets in `testdata/` can be inspected without installing the application.
+Save the printed workspace path. To reopen the same projects, start the executable from that directory or set a Windows shortcut’s **Start in** field to that path. Back up the entire workspace, including `.beastyrecon` and `midnight.ini`, before upgrading. Use synthetic data for this preview.
+
+Windows 11 x64 has been exercised locally. Clean-machine testing, accessibility checks and third-party redistribution review remain open. Debian 13 testing under WSL2 does not establish standalone Linux compatibility.
+
+[User manual](USER_MANUAL.md) · [Preview notes](RELEASE_NOTES.md) · [License](LICENSE) · [Third-party notices](THIRD_PARTY_NOTICES.md)
