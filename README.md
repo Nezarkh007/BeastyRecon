@@ -135,7 +135,7 @@ BeastyRecon does not crawl websites, collect URLs from the internet, check live 
 
 ![Welcome](Welcome.png)
 
-Download the ZIP from the [Windows x64 preview](https://github.com/Nezarkh007/BeastyRecon/releases/tag/v0.6.0-dev), verify its checksum and extract the entire archive. Open `BeastyRecon\BeastyRecon.exe` and try the synthetic demo. Keep the `_internal` folder beside the executable. See the [installation guide](INSTALLATION.md) to keep project data separate from the app and the [manual](USER_MANUAL.md) for a walkthrough.
+Download `BeastyRecon-0.6.0-dev-Windows-x64-r2.zip` from the [Windows x64 preview](https://github.com/Nezarkh007/BeastyRecon/releases/tag/v0.6.0-dev), verify its checksum and extract the entire archive. Open `BeastyRecon\BeastyRecon.exe` and try the synthetic demo. Keep the `_internal` folder beside the executable. See the [installation guide](INSTALLATION.md) to keep project data separate from the app and the [manual](USER_MANUAL.md) for a walkthrough.
 
 ## Technical Architecture
 

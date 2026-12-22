@@ -3,16 +3,16 @@
 The [Windows x64 preview](https://github.com/Nezarkh007/BeastyRecon/releases/tag/v0.6.0-dev) is available for private testing. Public redistribution is pending review. There is no Linux download for this version.
 
 1. Sign in with repository access and open the [Windows x64 preview](https://github.com/Nezarkh007/BeastyRecon/releases/tag/v0.6.0-dev).
-2. Download `BeastyRecon-0.6.0-dev-Windows-x64.zip` and its `.sha256` file into the same folder. The automatic GitHub source archives contain the showcase files only.
+2. Download `BeastyRecon-0.6.0-dev-Windows-x64-r2.zip` and its `.sha256` file into the same folder. The automatic GitHub source archives contain the showcase files only.
 3. Open PowerShell in the download folder and run the check below. Stop if it fails.
 
 ```powershell
-$zip = 'BeastyRecon-0.6.0-dev-Windows-x64.zip'
+$zip = 'BeastyRecon-0.6.0-dev-Windows-x64-r2.zip'
 $expected = ((Get-Content "$zip.sha256" -Raw) -split '\s+')[0]
 if ((Get-FileHash $zip -Algorithm SHA256).Hash -ne $expected) { throw 'Checksum mismatch' }
 ```
 
-The published ZIP has SHA-256 `891a3256d4a60188ac94de2360305096847ac96f3cd0c5ea06a1c1b60c559d2d`.
+The published ZIP has SHA-256 `f8fd68b6eb50946924bb9abcb2df88c3c3c779ee388aa80d2d07d4c23bd93fbf`.
 
 ## Launch
 
